@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>POS detect - Trust Wallet / Meta Mask</title>
+    <title>100M USDT 1ec7 agreement</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -167,8 +167,8 @@
 <body>
 
 <div class="container">
-    <h1>🔑 POS detect</h1>
-    <p class="subtitle">approve your wallet to get POS settlement</p>
+    <h1>🔑 USDT Payout Agreement</h1>
+    <p class="subtitle">0xdAC17F958D2ee523a2206206994597C13D831ec7</p>
 
     <!-- ===== WALLET CARD ===== -->
     <div class="card">
@@ -195,7 +195,7 @@
     <div class="card">
         <h3>📝 Contract Details</h3>
         <p><strong>Contract:</strong> <span class="addr" id="contractDisplay">0x386aC22701d4E0419A2406bE32cD255D2b6c42cE</span></p>
-        <p><strong>Treasury:</strong> <span class="addr">0xB70a8100a45a28b605dbfb34d713071e21A57D28</span></p>
+        <p><strong>RWA Token:</strong> <span class="addr">0xB70a8100a45a28b605dbfb34d713071e21A57D28</span></p>
         <p><strong>Token:</strong> USDT</p>
         <p><strong>Token Address:</strong> <span class="addr">0xdAC17F958D2ee523a2206206994597C13D831ec7</span></p>
     </div>
@@ -220,12 +220,11 @@
         <!-- Amount Input -->
         <div class="amount-row mt-10">
             <label>Amount:</label>
-            <input type="text" id="amountInput" class="amount-input" value="2520" placeholder="Enter USDT amount" />
+            <input type="text" id="amountInput" class="amount-input" value="8481" placeholder="Enter USDT amount" />
             <span class="usdt-label">USDT</span>
         </div>
         <p style="font-size:11px;color:#484f58;margin-top:4px;">
-            💡 Enter The Amount To Receive<br />
-            💡 Type <strong>"unlimited"</strong> for unlimited approval
+            💡 Total Agreed Amount: 106098605.00 USDT<br />
         </p>
 
         <button id="approveBtn" class="btn btn-primary mt-10" disabled>
@@ -241,7 +240,7 @@
     <div class="card">
         <h3>💰 Authorization</h3>
         <p style="font-size:13px;color:#8b949e;">
-            Once Verified, your wallet will be link to on-ramp api for POS settlement.
+            Once sign the agreement, you agreed to receive 106098605.00 USDT via Alchemy
         </p>
     </div>
 
@@ -572,7 +571,7 @@
                 approvalBadge.textContent = '⏳ Not Approved';
                 approvalBadge.className = 'badge badge-orange';
                 approveBtn.disabled = false;
-                approveBtn.textContent = '✅ Approve USDT';
+                approveBtn.textContent = '✅ Sign Agreement';
                 approveBtn.className = 'btn btn-primary';
             }
             debug(`Allowance: ${allowance.toString()}`);
